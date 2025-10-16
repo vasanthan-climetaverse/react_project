@@ -1,0 +1,94 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    margin-top: 200px;
+    width: 450px;
+    background: rgb(194, 186, 206);
+    padding-bottom: 30px;
+    border-radius: 20px;
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.text{
+    color: rgb(25, 0, 255);
+    font-size: 25px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+
+
+.inputs{
+    margin-top: 25px;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.input{
+    display: flex;
+    align-items: center;
+    margin: auto;
+    width: 300px;
+    height: 40px;
+    background-color: lch(100% 0.01 296.81);
+    border-radius: 6px;
+}
+
+.input img{
+    margin: 0px 10px;
+}
+
+.input input{
+    height: 28px;
+    width: 400px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+}
+
+
+ .submit{
+    margin: 2px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 170px;
+    height: 45px;
+    color: rgb(255, 255, 255);
+    background: rgb(60 142 249);
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+
+ }
+  .errors{
+    margin-left: 80px;
+    color: #ff0000;
+    display: flex;
+    align-items: normal;
+    margin-bottom: 20px;
+    
+
+  }
+  .errors general-error{
+    align-items: center;
+  }
+  .register{
+    text-align: center;
+    align-items: center;
+    margin: 10px;
+  }
+
+
